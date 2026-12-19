@@ -1,6 +1,6 @@
 ---
 name: sigmaos-alpm-rust-maintenance
-description: Maintain SigmaOS-alpm-rust (system): SigmaOS PKGBUILD model: validated metadata, source+checksum pairs, deterministic render.
+description: "Maintain SigmaOS-alpm-rust (system): SigmaOS PKGBUILD model: validated metadata, source+checksum pairs, deterministic render."
 ---
 
 # SigmaOS-alpm-rust Maintenance & Parity Skill
