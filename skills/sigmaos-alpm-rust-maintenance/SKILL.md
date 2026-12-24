@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-alpm-rust` code, tests, manifests, or
 |-------|-------|
 | **Name** | `SigmaOS-alpm-rust` |
 | **Kebab** | `alpm-rust` |
-| **Description** | SigmaOS PKGBUILD model: validated metadata, source+checksum pairs, deterministic render. |
+| **Description** | PKGBUILD model: validated metadata, source+checksum pairs, deterministic render. |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |
